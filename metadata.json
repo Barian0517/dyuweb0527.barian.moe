@@ -1,0 +1,6 @@
+{
+  "name": "大葉多媒體新聞網站",
+  "description": "大葉大學多媒體數位內容學士學位學程新聞入口網站",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
